@@ -1,7 +1,7 @@
 # Welcome to the CraftFX wiki
 
 ## Description
-CraftFX allows new custom item creation along with customizable effects and recipes
+CraftFX allows custom item creation along with customizable effects and recipes
 
 ## Features:
 * Create items with customised names, lore, enchantments, and material data for your players to use!
