@@ -1,5 +1,6 @@
 # CraftFX Wiki
 
+* [[Home]]
 * [[Configuration]]
 * [[Creating Custom Items]]
   * [[Adding Effects]]
